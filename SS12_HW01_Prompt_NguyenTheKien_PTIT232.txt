@@ -1,0 +1,47 @@
+========================================================
+FILE 01: LỊCH SỬ PROMPT - BÀI TẬP 01 (eKYC)
+Session 12 - Nguyễn Thế Kiên - PTIT232
+========================================================
+
+--------------------------------------------------------
+PROMPT 1: Thiết lập vai trò + Phân tích hệ thống
+--------------------------------------------------------
+
+Hãy đóng vai một Senior Business Analyst có 10 năm kinh nghiệm trong
+lĩnh vực FinTech và Ngân hàng số.
+
+Tôi cần bạn phân tích nghiệp vụ cho dự án sau:
+
+Ngân hàng số ABC Bank muốn số hóa hoàn toàn quy trình mở thẻ qua eKYC
+(Electronic Know Your Customer). Luồng cơ bản:
+Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD
+-> Quét khuôn mặt (Liveness check) -> Hệ thống đối chiếu dữ liệu
+-> Cấp số tài khoản tự động nếu hợp lệ.
+Mục tiêu cốt lõi: "Zero manual operation" - giảm thiểu tối đa sự can
+thiệp của giao dịch viên.
+
+Hãy phân tích và trả về đầy đủ 5 thành phần sau, trình bày dưới dạng
+Markdown có cấu trúc rõ ràng:
+1. Actors (Các tác nhân tham gia hệ thống)
+2. Business Flow (Luồng nghiệp vụ từng bước)
+3. Functional Requirements (Yêu cầu chức năng)
+4. Non-Functional Requirements (Yêu cầu phi chức năng: bảo mật, hiệu năng, tuân thủ pháp lý)
+5. Assumptions & Business Rules (Giả định và Quy tắc nghiệp vụ)
+
+--------------------------------------------------------
+PROMPT 2: Chuyển đổi thành User Story
+--------------------------------------------------------
+
+Dựa trên phân tích nghiệp vụ ở trên, hãy chuyển đổi các Functional
+Requirements thành danh sách User Story theo đúng chuẩn:
+"As a [vai trò], I want to [mục tiêu], so that [giá trị]."
+
+Mỗi User Story cần có mã định danh (US-01, US-02...) và nhóm theo actor.
+
+--------------------------------------------------------
+PROMPT 3: Sinh danh sách Use Case
+--------------------------------------------------------
+
+Từ các User Story trên, hãy sinh danh sách Use Case tương ứng.
+Mỗi Use Case gồm: mã UC, tên Use Case, Actor chính, và mô tả ngắn gọn.
+Trình bày dưới dạng bảng Markdown.
